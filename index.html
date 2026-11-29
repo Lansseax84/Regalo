@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111522">
+    <meta name="description" content="Una historia interactiva de Isa y Óscar, a través de la distancia.">
+    <title>A través de la distancia</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="historia.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topline">
+        <span class="pixel-heart" aria-hidden="true">♥</span>
+        <span>una historia de Isa y Óscar</span>
+        <span class="pixel-heart" aria-hidden="true">♥</span>
+      </header>
+
+      <section class="story-card" aria-labelledby="story-title">
+        <div class="scene-frame">
+          <canvas
+            class="scene-art"
+            id="scene-art"
+            width="320"
+            height="140"
+            role="img"
+            aria-label="La habitación de Isa la noche de su cumpleaños"
+          ></canvas>
+          <span class="scene-tag" id="scene-tag">ESPAÑA ↔ ARGENTINA</span>
+          <span class="love-note" id="love-note" aria-hidden="true" hidden>
+            TE AMO <span>♥</span> TE QUIERO
+          </span>
+        </div>
+
+        <div class="story-content">
+          <p class="eyebrow" id="scene-label">CAPÍTULO 01 · 14 DE MARZO</p>
+          <h1 id="story-title">A través de la distancia</h1>
+          <p class="story-text" id="scene-text" aria-live="polite"></p>
+          <div class="choices" id="choices" aria-label="Elige qué hacer"></div>
+          <p class="progress" id="progress" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <footer>una historia hecha con cariño <span aria-hidden="true">♥</span></footer>
+    </main>
+  </body>
+</html>
