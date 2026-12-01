@@ -92,12 +92,12 @@ const escenas = {
     arte: "lago",
     memoria: true,
     texto: [
-      "Tengo 17 años y, como tú, tengo problemas desde pequeño. Tengo una discapacidad y me dan miedo bastantes cosas, bb.",
-      "Me daba miedo no poder alcanzar mi sueño de ser programador. La verdad, no sabía qué quería ser de mayor; solo me gustaba jugar a videojuegos. Desde pequeño he estado con amigos, sonriendo y haciendo bromas, pero llegó un momento en que lo dejé. Me quedé solo y no sabía quién era.",
-      "Al alejarme, me daba miedo fracasar y volver a actuar como antes. Me daba y me da miedo decepcionar a mis padres, a mí mismo y a la gente que me rodea, o no alcanzar el futuro que sueño. Me daba miedo, bb… quedarme solo toda la vida por mi discapacidad, no poder tener novia ni volver a sentir que el tiempo avanzaba y que todo se volvía más claro.",
-      "Desde hace un año he cambiado gracias a la gente que está a mi alrededor. Mi último deseo era algo más. Ya tenía todo lo que necesitaba: un sueño, confianza y amigos.",
-      "Lo único que me faltaba eras tú… y nadie más que tú. Elegiría estar contigo mil millones de veces antes que con cualquier otra persona. Eres graciosa, cariñosa, algo picante y molesta, ¡jajaja! Me alegro de que hayas aparecido en mi vida, bb.",
-      "Y yo, bb… nunca te dejaré sola, amor."
+      "Tengo 17 años y, como tú, tengo problemas desde pequeño. Tengo una discapacidad y me dan miedo bastantes cosas bb..",
+      "Me daba miedo no poder alcanzar mi sueño de ser programador... La verdad no sabía qué quería ser de mayor... solo me gustaba jugar a videojuegos. Desde pequeño he estado con amigos, sonriendo y haciendo bromas, pero llegó un momento en que lo dejé... Y me quedé solo... y no sabía quién era en si me empezaba a encerrar mucho...",
+      "Al alejarme, me daba miedo fracasar y volver a actuar como antes... Me daba y me da miedo decepcionar a mis padres.. Y sobre todo a mí mismo y a la gente que me rodea, o no alcanzar el futuro del sueño que tenia... Me daba miedo bb… quedarme solo toda la vida por mi discapacidad, no poder tener novia.. ni volver a sentir que el tiempo avanzaba... y que todo se volvía más claro...",
+      "Desde hace un año he cambiado gracias a la gente que está a mi alrededor. Mi último deseo era algo más.. Ya tenía todo lo que necesitaba: un sueño, confianza y amigos...",
+      "Lo único que me faltaba eras tú… y nadie más que tú. Elegiría estar contigo mil millones de veces antes que con cualquier otra persona... Eres graciosa, cariñosa, algo picante y molesta, XDDD.... Me alegro de que hayas aparecido en mi vida..... bb....",
+      "Y yo, bb… nunca te dejaré sola amor...."
     ].join("\n\n"),
     opciones: [{ texto: "Volver al principio.", destino: "cumple" }]
   }
